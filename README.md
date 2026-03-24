@@ -1,2 +1,5 @@
-# portafolio-ios
-Portafolio de proyectos de aplicaciones móviles iOS
+# 🍎 Portafolio iOS
+
+Este es el portafolio de proyectos de aplicaciones móviles para iOS. Bienvenido!
+
+:construction: En construcción :construction:
